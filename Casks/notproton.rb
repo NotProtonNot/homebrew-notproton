@@ -1,6 +1,6 @@
 cask "notproton" do
-  version "1.2.8"
-  sha256 "fef0f98de7b3161aad44436dfb12718357e2578c2afa01008e2eae3fdf637d3e"
+  version "1.2.9"
+  sha256 "6837e38327e904dd60ef6dbeb06afa8e0c48233c8632e0a60365c88928237a69"
 
   url "https://github.com/NotProtonNot/NotProton/releases/download/v#{version}/NotProton.zip"
   name "NotProton"
